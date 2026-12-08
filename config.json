@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "get-woke/woke-action-reviewdog",
+    "synced_tag": "v0",
+    "synced_commit": "d71fd0115146a01c3181439ce714e21a69d75e31",
+    "archived": false
+  }
+}
